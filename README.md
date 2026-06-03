@@ -90,7 +90,7 @@ preencha os campos com as informações abaixo:
 
 ```bash
 username=root
-password=root123
+password=root_pwd
 ```
 
 Aguarde alguns segundos até o container estar pronto. Para verificar se está rodando:
