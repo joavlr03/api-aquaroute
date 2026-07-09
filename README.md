@@ -207,3 +207,15 @@ Para remover o container:
 ```bash
 docker rm mysql-aquaroute
 ```
+
+## Imagens
+
+<img width="973" height="687" alt="Captura de tela 2026-06-15 170752" src="https://github.com/user-attachments/assets/aa30ba05-02e0-46f9-afab-f9c81f2681ea" />
+
+<img width="1494" height="628" alt="Captura de tela 2026-06-15 171045" src="https://github.com/user-attachments/assets/6d307087-7582-4057-90d5-4013332776fd" />
+
+<img width="578" height="268" alt="Captura de tela 2026-06-15 170642" src="https://github.com/user-attachments/assets/a269ce8c-b47e-4db7-9998-baba84020d37" />
+
+
+
+
